@@ -1,0 +1,1 @@
+The EXE might get false flagged by your anti-virus. This can be safety ignored and this will not harm your computer. You can even look at the code yourself if you dont believe me.
