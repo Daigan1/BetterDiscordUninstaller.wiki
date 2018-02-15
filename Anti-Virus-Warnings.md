@@ -1,1 +1,1 @@
-The EXE might get false flagged by your anti-virus. This can be safety ignored and this will not harm your computer. You can even look at the code yourself if you dont believe me.
+The EXE might get false flagged by your anti-virus. This can be safety ignored and this will not harm your computer. You can even look at the code yourself if you do not trust the program. The reason the exe is in a zip file is also to try and bypass the built in windows false flags of the program
